@@ -1,0 +1,15 @@
+<div class="splash-screen" *ngIf="showSplash">
+  <div class="splash-content">
+    <div class="logo-container">
+      <div class="logo">
+        <img src="/logo.png" alt="App Logo">
+      </div>
+      <div class="spinner"></div>
+    </div>
+    <h1>{{ appName }}</h1>
+    <p>Loading...</p>
+    <div class="progress-bar">
+      <div class="progress" [style.width.%]="progress"></div>
+    </div>
+  </div>
+</div>
