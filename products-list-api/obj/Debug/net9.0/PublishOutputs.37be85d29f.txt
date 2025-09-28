@@ -1,0 +1,9 @@
+C:\Users\user\Desktop\ProductListSystem\products-list-api\obj\Debug\net9.0\PubTmp\Out\products-list-api.exe
+C:\Users\user\Desktop\ProductListSystem\products-list-api\obj\Debug\net9.0\PubTmp\Out\appsettings.Development.json
+C:\Users\user\Desktop\ProductListSystem\products-list-api\obj\Debug\net9.0\PubTmp\Out\appsettings.json
+C:\Users\user\Desktop\ProductListSystem\products-list-api\obj\Debug\net9.0\PubTmp\Out\products-list-api.dll
+C:\Users\user\Desktop\ProductListSystem\products-list-api\obj\Debug\net9.0\PubTmp\Out\products-list-api.deps.json
+C:\Users\user\Desktop\ProductListSystem\products-list-api\obj\Debug\net9.0\PubTmp\Out\products-list-api.runtimeconfig.json
+C:\Users\user\Desktop\ProductListSystem\products-list-api\obj\Debug\net9.0\PubTmp\Out\products-list-api.pdb
+C:\Users\user\Desktop\ProductListSystem\products-list-api\obj\Debug\net9.0\PubTmp\Out\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\user\Desktop\ProductListSystem\products-list-api\obj\Debug\net9.0\PubTmp\Out\Microsoft.OpenApi.dll

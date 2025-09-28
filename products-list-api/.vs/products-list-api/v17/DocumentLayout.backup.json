@@ -1,0 +1,261 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\ProductListSystem\\products-list-api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{225ED379-5705-4338-963A-284E9D9624A0}|products-list-api.csproj|c:\\users\\user\\desktop\\productlistsystem\\products-list-api\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{225ED379-5705-4338-963A-284E9D9624A0}|products-list-api.csproj|solutionrelative:services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{225ED379-5705-4338-963A-284E9D9624A0}|products-list-api.csproj|c:\\users\\user\\desktop\\productlistsystem\\products-list-api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{225ED379-5705-4338-963A-284E9D9624A0}|products-list-api.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{225ED379-5705-4338-963A-284E9D9624A0}|products-list-api.csproj|c:\\users\\user\\desktop\\productlistsystem\\products-list-api\\model\\responses\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{225ED379-5705-4338-963A-284E9D9624A0}|products-list-api.csproj|solutionrelative:model\\responses\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{225ED379-5705-4338-963A-284E9D9624A0}|products-list-api.csproj|c:\\users\\user\\desktop\\productlistsystem\\products-list-api\\model\\dtos\\checkcoderesponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{225ED379-5705-4338-963A-284E9D9624A0}|products-list-api.csproj|solutionrelative:model\\dtos\\checkcoderesponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{225ED379-5705-4338-963A-284E9D9624A0}|products-list-api.csproj|c:\\users\\user\\desktop\\productlistsystem\\products-list-api\\model\\responses\\productresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{225ED379-5705-4338-963A-284E9D9624A0}|products-list-api.csproj|solutionrelative:model\\responses\\productresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{225ED379-5705-4338-963A-284E9D9624A0}|products-list-api.csproj|c:\\users\\user\\desktop\\productlistsystem\\products-list-api\\model\\dtos\\updateproductrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{225ED379-5705-4338-963A-284E9D9624A0}|products-list-api.csproj|solutionrelative:model\\dtos\\updateproductrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{225ED379-5705-4338-963A-284E9D9624A0}|products-list-api.csproj|c:\\users\\user\\desktop\\productlistsystem\\products-list-api\\model\\dtos\\createproductrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{225ED379-5705-4338-963A-284E9D9624A0}|products-list-api.csproj|solutionrelative:model\\dtos\\createproductrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{225ED379-5705-4338-963A-284E9D9624A0}|products-list-api.csproj|c:\\users\\user\\desktop\\productlistsystem\\products-list-api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{225ED379-5705-4338-963A-284E9D9624A0}|products-list-api.csproj|solutionrelative:controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{225ED379-5705-4338-963A-284E9D9624A0}|products-list-api.csproj|c:\\users\\user\\desktop\\productlistsystem\\products-list-api\\model\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{225ED379-5705-4338-963A-284E9D9624A0}|products-list-api.csproj|solutionrelative:model\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{225ED379-5705-4338-963A-284E9D9624A0}|products-list-api.csproj|c:\\users\\user\\desktop\\productlistsystem\\products-list-api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{225ED379-5705-4338-963A-284E9D9624A0}|products-list-api.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{225ED379-5705-4338-963A-284E9D9624A0}|products-list-api.csproj|c:\\users\\user\\desktop\\productlistsystem\\products-list-api\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{225ED379-5705-4338-963A-284E9D9624A0}|products-list-api.csproj|solutionrelative:services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{225ED379-5705-4338-963A-284E9D9624A0}|products-list-api.csproj|c:\\users\\user\\desktop\\productlistsystem\\products-list-api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{225ED379-5705-4338-963A-284E9D9624A0}|products-list-api.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{225ED379-5705-4338-963A-284E9D9624A0}|products-list-api.csproj|c:\\users\\user\\desktop\\productlistsystem\\products-list-api\\products-list-api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{225ED379-5705-4338-963A-284E9D9624A0}|products-list-api.csproj|solutionrelative:products-list-api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 181,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:254354193:0:{71f361cc-493f-47c0-923f-f2570b6f8618}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{4a18f9d0-b838-11d0-93eb-00a0c90f2734}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\ProductListSystem\\products-list-api\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\ProductListSystem\\products-list-api\\Services\\ProductService.cs",
+              "RelativeToolTip": "Services\\ProductService.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAiwBUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T19:25:15.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\ProductListSystem\\products-list-api\\Services\\IProductService.cs",
+              "RelativeDocumentMoniker": "Services\\IProductService.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\ProductListSystem\\products-list-api\\Services\\IProductService.cs",
+              "RelativeToolTip": "Services\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T19:23:59.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductResponse.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\ProductListSystem\\products-list-api\\Model\\Responses\\ProductResponse.cs",
+              "RelativeDocumentMoniker": "Model\\Responses\\ProductResponse.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\ProductListSystem\\products-list-api\\Model\\Responses\\ProductResponse.cs",
+              "RelativeToolTip": "Model\\Responses\\ProductResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T19:21:28.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\ProductListSystem\\products-list-api\\Model\\Responses\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "Model\\Responses\\ApiResponse.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\ProductListSystem\\products-list-api\\Model\\Responses\\ApiResponse.cs",
+              "RelativeToolTip": "Model\\Responses\\ApiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T19:21:02.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CheckCodeResponse.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\ProductListSystem\\products-list-api\\Model\\DTOs\\CheckCodeResponse.cs",
+              "RelativeDocumentMoniker": "Model\\DTOs\\CheckCodeResponse.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\ProductListSystem\\products-list-api\\Model\\DTOs\\CheckCodeResponse.cs",
+              "RelativeToolTip": "Model\\DTOs\\CheckCodeResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T19:17:49.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UpdateProductRequest.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\ProductListSystem\\products-list-api\\Model\\DTOs\\UpdateProductRequest.cs",
+              "RelativeDocumentMoniker": "Model\\DTOs\\UpdateProductRequest.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\ProductListSystem\\products-list-api\\Model\\DTOs\\UpdateProductRequest.cs",
+              "RelativeToolTip": "Model\\DTOs\\UpdateProductRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T19:17:17.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CreateProductRequest.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\ProductListSystem\\products-list-api\\Model\\DTOs\\CreateProductRequest.cs",
+              "RelativeDocumentMoniker": "Model\\DTOs\\CreateProductRequest.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\ProductListSystem\\products-list-api\\Model\\DTOs\\CreateProductRequest.cs",
+              "RelativeToolTip": "Model\\DTOs\\CreateProductRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T19:16:33.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\ProductListSystem\\products-list-api\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\user\\Desktop\\ProductListSystem\\products-list-api\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-25T18:50:13.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\ProductListSystem\\products-list-api\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\ProductListSystem\\products-list-api\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAgwDsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T18:47:59.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\ProductListSystem\\products-list-api\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\ProductListSystem\\products-list-api\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAwwAoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T18:46:13.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\ProductListSystem\\products-list-api\\Model\\Product.cs",
+              "RelativeDocumentMoniker": "Model\\Product.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\ProductListSystem\\products-list-api\\Model\\Product.cs",
+              "RelativeToolTip": "Model\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T18:42:37.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "products-list-api.csproj",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\ProductListSystem\\products-list-api\\products-list-api.csproj",
+              "RelativeDocumentMoniker": "products-list-api.csproj",
+              "ToolTip": "C:\\Users\\user\\Desktop\\ProductListSystem\\products-list-api\\products-list-api.csproj",
+              "RelativeToolTip": "products-list-api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-25T18:37:39.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\ProductListSystem\\products-list-api\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\ProductListSystem\\products-list-api\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Controllers\\ProductController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAgwBgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T18:34:41.783Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

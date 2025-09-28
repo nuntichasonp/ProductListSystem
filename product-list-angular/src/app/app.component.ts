@@ -4,9 +4,10 @@ import { SplashScreenComponent } from "./screen/splash-screen/splash-screen.comp
 
 @Component({
   selector: 'app-root',
+  standalone: true,
   imports: [RouterOutlet, SplashScreenComponent],
   templateUrl: './app.component.html',
-  styleUrl: './app.component.scss'
+  styleUrl: './app.component.scss',
 })
 export class AppComponent {
   title = 'product-list-angular';

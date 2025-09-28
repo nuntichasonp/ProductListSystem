@@ -1,1 +1,271 @@
-<p>home-screen works!</p>
+<div class="container">
+  <header>
+    <h1>Product Code Management System</h1>
+    <p class="subtitle">Efficient product code management solution</p>
+  </header>
+  
+  <div class="main-content">
+    <!-- Product Form Section -->
+    <section class="input-section">
+      <h2>Add New Product Code</h2>
+      
+      <!-- Success Message -->
+      <div *ngIf="successMessage" class="success-message">
+        <i class="fas fa-check-circle"></i> {{ successMessage }}
+      </div>
+
+      <div class="form-group">
+        <label for="productCode">Product Code</label>
+        <div class="input-with-format">
+          <input 
+            type="text" 
+            id="productCode" 
+            [(ngModel)]="productCode"
+            (input)="formatProductCodeInput()"
+            (keypress)="handleKeyPress($event)"
+            placeholder="XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX" 
+            maxlength="35"
+            [disabled]="isLoading"
+            [class.error]="isErrorModalOpen">
+          <div class="format-hint">
+            <i class="fas fa-info-circle"></i> Format: XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX (uppercase letters and numbers only)
+          </div>
+        </div>
+      </div>
+      
+      <div class="buttons">
+        <button 
+          class="btn-primary" 
+          (click)="addProduct()"
+          [disabled]="isLoading || !isFormValid"
+          [class.loading]="isLoading">
+          <svg
+    *ngIf="!isLoading"
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 24 24"
+    width="18"
+    height="18"
+    fill="currentColor"
+  >
+    <path d="M12 5v14m-7-7h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+  </svg>
+
+  <!-- ไอคอนหมุน -->
+  <svg
+    *ngIf="isLoading"
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 24 24"
+    width="18"
+    height="18"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="2"
+    stroke-linecap="round"
+    class="spin"
+  >
+    <path
+      d="M12 2a10 10 0 1 0 10 10"
+      stroke-dasharray="31.4"
+      stroke-dashoffset="10"
+    />
+  </svg>
+<span>          {{ addButtonText }} </span>
+        </button>
+        <button 
+          class="btn-secondary" 
+          (click)="generateProductCode()"
+          [disabled]="isLoading">
+          <svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 24 24"
+    width="18"
+    height="18"
+    fill="currentColor"
+    aria-hidden="true"
+    focusable="false"
+  >
+    <path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/>
+  </svg>
+  <span>Generate Code</span>
+        </button>
+      </div>
+    </section>
+    
+    <!-- Product List Section -->
+    <section class="table-section">
+      <div class="table-header">
+        <div class="table-title">All Product Codes</div>
+        <div class="product-count">{{ productCount }} items</div>
+      </div>
+      
+      <div class="table-container">
+        <!-- Loading State -->
+        <div *ngIf="showLoading" class="empty-state">
+          <i class="fas fa-spinner fa-spin"></i>
+          <h3>Loading Products...</h3>
+        </div>
+
+        <!-- Empty State -->
+        <div *ngIf="showEmptyState" class="empty-state">
+          <i class="fas fa-box-open"></i>
+          <h3>No Product Codes</h3>
+          <p>Click "Add Product Code" to add your first product code</p>
+        </div>
+
+        <!-- Products Table -->
+        <table *ngIf="hasProducts && !showLoading" class="products-table">
+          <thead>
+            <tr>
+              <th width="5%">#</th>
+              <th width="65%">Product Code</th>
+              <th width="30%">Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr *ngFor="let product of products; let i = index" class="product-row">
+              <td class="index">{{ i + 1 }}</td>
+              <td class="code">{{ product.code }}</td>
+              <td class="actions">
+                <div class="action-buttons">
+                  <button 
+                    class="action-btn qrcode-btn" 
+                    (click)="showQRCode(product.code)"
+                    title="Show QR Code">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M3 11h8V3H3v8zm2-6h4v4H5V5zM3 21h8v-8H3v8zm2-6h4v4H5v-4zM13 3v8h8V3h-8zm6 6h-4V5h4v4zM13 13h8v8h-8v-8zm6 6h-4v-4h4v4z"/>
+                    </svg>
+                  </button>
+                  <button 
+                    class="action-btn delete-btn" 
+                    (click)="openDeleteModal(product)"
+                    title="Delete Product Code">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6v12zM19 4h-3.5l-1-1h-5l-1 1H5v2h14V4z"/>
+                    </svg>
+                  </button>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+  
+  <!-- QR Code Modal -->
+  @if(isQRModalOpen){
+  <div class="modal-overlay" (click)="closeQRCodeModal()">
+    <div class="modal-content" (click)="$event.stopPropagation()">
+      <div class="modal-header">
+        <h3 class="modal-title">Product Code QR Code</h3>
+        <button class="close-btn" (click)="closeQRCodeModal()" title="Close">
+          <svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 24 24"
+    width="20"
+    height="20"
+    fill="currentColor"
+  >
+    <path
+      d="M6.225 4.811a1 1 0 0 0-1.414 1.414L10.586 12l-5.775 5.775a1 1 0 0 0 1.414 1.414L12 13.414l5.775 5.775a1 1 0 0 0 1.414-1.414L13.414 12l5.775-5.775a1 1 0 0 0-1.414-1.414L12 10.586 6.225 4.811z"
+    />
+  </svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="qrcode-container">
+          <qrcode [qrdata]="qrCodeContent" [width]="200" [errorCorrectionLevel]="'M'"></qrcode>
+        </div>
+        <p class="product-code-display">{{ qrCodeContent }}</p>
+      </div>
+    </div>
+  </div>
+  } @else {}
+
+  <!-- Delete Confirmation Modal -->
+  @if(isDeleteModalOpen){
+  <div class="modal-overlay" (click)="closeDeleteModal()">
+    <div class="modal-content delete-modal" (click)="$event.stopPropagation()">
+      <div class="modal-header">
+        <h3 class="modal-title">Delete Product Code</h3>
+        <button class="close-btn" (click)="closeDeleteModal()" title="Close">
+          <svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 24 24"
+    width="20"
+    height="20"
+    fill="currentColor"
+  >
+    <path
+      d="M6.225 4.811a1 1 0 0 0-1.414 1.414L10.586 12l-5.775 5.775a1 1 0 0 0 1.414 1.414L12 13.414l5.775 5.775a1 1 0 0 0 1.414-1.414L13.414 12l5.775-5.775a1 1 0 0 0-1.414-1.414L12 10.586 6.225 4.811z"
+    />
+  </svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="warning-icon">
+          <i class="fas fa-exclamation-triangle"></i>
+        </div>
+        <h4>Are you sure you want to delete this product code?</h4>
+        <p class="product-code-to-delete">{{ productToDelete?.code }}</p>
+        <p class="warning-text">This action cannot be undone. The product code will be permanently removed from the system.</p>
+      </div>
+      <div class="modal-footer">
+        <button class="btn-secondary" (click)="closeDeleteModal()">Cancel</button>
+        <button class="btn-danger" (click)="confirmDelete()" [disabled]="isLoading">
+         Delete
+        </button>
+      </div>
+    </div>
+  </div>
+  } @else {}
+
+  <!-- Error Modal -->
+  @if(isErrorModalOpen){
+  <div class="modal-overlay" (click)="closeErrorModal()">
+    <div class="modal-content error-modal" (click)="$event.stopPropagation()">
+      <div class="modal-header">
+        <div class="modal-header-icon error">
+          <i class="fas fa-exclamation-circle"></i>
+        </div>
+        <h3 class="modal-title">Error</h3>
+        <button class="close-btn" (click)="closeErrorModal()" title="Close">
+          <svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 24 24"
+    width="20"
+    height="20"
+    fill="currentColor"
+  >
+    <path
+      d="M6.225 4.811a1 1 0 0 0-1.414 1.414L10.586 12l-5.775 5.775a1 1 0 0 0 1.414 1.414L12 13.414l5.775 5.775a1 1 0 0 0 1.414-1.414L13.414 12l5.775-5.775a1 1 0 0 0-1.414-1.414L12 10.586 6.225 4.811z"
+    />
+  </svg>
+        </button>
+      </div>
+      
+      <div class="modal-body">
+        <div class="error-content">
+          <p class="error-message">{{ errorMessage }}</p>
+          <div class="error-suggestions">
+            <h4>Suggestions:</h4>
+            <ul>
+              <li>Check your internet connection</li>
+              <li>Verify the product code format</li>
+              <li>Ensure the product code is unique</li>
+              <li>Try again in a few moments</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      
+      <div class="modal-footer">
+        <button class="btn-primary" (click)="closeErrorModal()">OK, I Understand</button>
+        <button class="btn-secondary" (click)="closeErrorModal()">
+          <i class="fas fa-redo"></i> Try Again
+        </button>
+      </div>
+    </div>
+  </div>
+  } @else {}
+</div>
